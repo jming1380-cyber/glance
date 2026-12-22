@@ -18,10 +18,10 @@
   },
   "slides": {
     "weather": true,
-    "stocks": true,
+    "stocks": false,
     "calendar": true,
     "world": true,
-    "news": true,
+    "news": false,
     "photos": true
   },
   "carousel": {
@@ -29,12 +29,12 @@
     "intervalSeconds": 15,
     "manualPauseSeconds": 60,
     "schedule": [
-      { "slide": "weather", "seconds": 15 },
+      { "slide": "weather", "seconds": 30 },
       { "slide": "stocks", "seconds": 15 },
-      { "slide": "calendar", "seconds": 15 },
-      { "slide": "world", "seconds": 15 },
+      { "slide": "calendar", "seconds": 30 },
+      { "slide": "world", "seconds": 20 },
       { "slide": "news", "seconds": 30 },
-      { "slide": "photos", "seconds": 30 }
+      { "slide": "photos", "seconds": 60 }
     ]
   },
   "calendar": {
@@ -97,39 +97,8 @@
       "lat": 31.2304,
       "lon": 121.4737,
       "timezone": "Asia/Shanghai"
-    },
-    {
-      "id": "tokyo",
-      "name": "Tokyo",
-      "region": "JP",
-      "lat": 35.6762,
-      "lon": 139.6503,
-      "timezone": "Asia/Tokyo"
-    },
-    {
-      "id": "london",
-      "name": "London",
-      "region": "UK",
-      "lat": 51.5072,
-      "lon": -0.1276,
-      "timezone": "Europe/London"
-    },
-    {
-      "id": "singapore",
-      "name": "Singapore",
-      "region": "SG",
-      "lat": 1.3521,
-      "lon": 103.8198,
-      "timezone": "Asia/Singapore"
-    },
-    {
-      "id": "sydney",
-      "name": "Sydney",
-      "region": "AU",
-      "lat": -33.8688,
-      "lon": 151.2093,
-      "timezone": "Australia/Sydney"
     }
+  
   ],
   "stocks": {
     "defaultRange": "1d",

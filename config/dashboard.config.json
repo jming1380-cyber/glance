@@ -19,8 +19,8 @@
   "slides": {
     "weather": true,
     "stocks": false,
-    "calendar": true,
-    "world": true,
+    "calendar": false,
+    "world": false,
     "news": false,
     "photos": true
   },
